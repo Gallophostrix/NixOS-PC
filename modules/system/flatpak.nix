@@ -1,4 +1,8 @@
-{inputs, ...}: {
+{
+  inputs,
+  lib,
+  ...
+}: {
   imports = [inputs.nix-flatpak.nixosModules.nix-flatpak];
 
   services = {
@@ -19,8 +23,23 @@
         # Add other Flatpak IDs here, e.g., "org.mozilla.firefox"
       ];
 
-      # Optional: Automatically update Flatpaks when you run nixos-rebuild switch
-      update.onActivation = true;
+      update = {
+        onActivation = false;
+        auto = {
+          enable = true;
+          onCalendar = "weekly";
+        };
+      };
+    };
+  };
+
+  systemd.services.flatpak-managed-install.wantedBy = lib.mkForce [];
+
+  systemd.timers.flatpak-install-delayed = {
+    wantedBy = ["timers.target"];
+    timerConfig = {
+      OnBootSec = "2min";
+      Unit = "flatpak-managed-install.service";
     };
   };
 }
