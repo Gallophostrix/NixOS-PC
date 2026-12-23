@@ -7,7 +7,7 @@ for i = 6, 10 do
 end
 
 -- === Window rules ===
-hl.window_rule({ match = { class = "brave-browser" }, workspace = "6 silent" })
+hl.window_rule({ match = { class = "brave-origin" }, workspace = "6 silent" })
 
 hl.window_rule({
     name = "opacity-terminals",
@@ -19,7 +19,8 @@ hl.window_rule({ name = "opacity-nvim", match = { class = "nvim-wrapper" }, opac
 hl.window_rule({ name = "opacity-emacs", match = { class = "Emacs" }, opacity = "0.90 0.90" })
 hl.window_rule({ name = "opacity-gcr", match = { class = "gcr-prompter" }, opacity = "0.90 0.90" })
 hl.window_rule({ name = "opacity-polkit-title", match = { title = "^(Hyprland Polkit Agent)$" }, opacity = "0.90 0.90" })
-hl.window_rule({ name = "opacity-brave", match = { class = "^(brave-browser|Brave-browser)$" }, opacity = "0.95 0.85" })
+hl.window_rule({ name = "opacity-brave", match = { class = "^(brave-browser|Brave-browser|brave-origin)$" }, opacity =
+"0.95 0.85" })
 hl.window_rule({
     name = "opacity-filemanagers",
     match = { class = "^(org.gnome.Nautilus|thunar)$" },
@@ -69,7 +70,7 @@ hl.window_rule({ name = "video-effects", match = { tag = "video" }, sync_fullscr
 hl.window_rule({ name = "float-misc", match = { class = "^(qt5ct|nwg-look|org.kde.ark|Signal|com.github.rafostar.Clapper|app.drey.Warp|net.davidotek.pupgui2|eog|io.gitlab.theevilskeleton.Upscaler|pavucontrol|blueman-manager|.blueman-manager-wrapped|nm-applet|nm-connection-editor)$" }, float = true })
 hl.window_rule({ name = "float-polkit", match = { class = "hyprpolkitagent" }, float = true })
 hl.window_rule({ name = "float-spotify", match = { class = "^(Spotify|spotify)$" }, float = true, size = { 1000, 875 }, move = { 10, 55 } })
-hl.window_rule({ name = "float-bitwarden", match = { class = "brave-nngceckbapebfimnlniiiahkandclblb-Default"}, float = true})
+hl.window_rule({ name = "float-bitwarden", match = { class = "brave-nngceckbapebfimnlniiiahkandclblb-Default" }, float = true })
 
 hl.window_rule({ name = "float-settings", match = { title = "Noctalia Settings" }, float = true })
 
