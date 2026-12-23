@@ -27,7 +27,7 @@
         default = {
           auto_hide = false;
           background_opacity = 0.75;
-          border = "outline";
+          border = "outline_variant";
           border_width = 0.0;
           capsule = false;
           capsule_fill = "on_secondary";
@@ -185,7 +185,7 @@
         active_scale = 1.0;
         auto_hide = true;
         background_opacity = 0.85000002384185791;
-        border = "outline";
+        border = "outline_variant";
         border_width = 0.0;
         concave_edge_corners = true;
         cross_axis_padding = 8;
@@ -394,7 +394,7 @@
             type = "login_box";
 
             settings = {
-              background_color = "surface_variant";
+              background_color = "surface_container";
               background_opacity = 0.88;
               background_radius = 12.0;
               center_password_text = false;
@@ -424,7 +424,7 @@
             type = "login_box";
 
             settings = {
-              background_color = "surface_variant";
+              background_color = "surface_container";
               background_opacity = 0.88;
               background_radius = 12.0;
               center_password_text = false;
@@ -569,7 +569,6 @@
       };
 
       shell = {
-        app_icon_colorize = false;
         avatar_path = "/mnt/data/Images/Affichage/Photo de profil/Gallophostrix.png";
         button_borders = true;
         card_borders = true;
@@ -1048,7 +1047,7 @@
 
         taskbar = {
           active_opacity = 1.0;
-          empty_color = "surface_variant";
+          empty_color = "surface_container";
           focused_color = "on_primary";
           group_by_workspace = true;
           group_single_icon_per_app = false;
@@ -1102,7 +1101,7 @@
 
         workspaces = {
           change_color_on_hover = true;
-          empty_color = "surface_variant";
+          empty_color = "surface_container";
           focused_color = "primary";
           focused_output_only = true;
           label_source = "id";
